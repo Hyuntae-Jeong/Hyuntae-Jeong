@@ -22,21 +22,24 @@
 <a href="https://github.com/Hyuntae-Jeong/Woodada"><img src="https://raw.githubusercontent.com/Hyuntae-Jeong/Woodada/main/app/docs/icon.png" width="120" alt="Woodada"></a><br>
 <a href="https://github.com/Hyuntae-Jeong/Woodada"><b>🐈 Woodada</b></a><br>
 <sub>CPU &amp; Memory Cats on Your Taskbar</sub><br><br>
-<a href="https://github.com/Hyuntae-Jeong/Woodada/releases"><img src="https://img.shields.io/github/downloads/Hyuntae-Jeong/Woodada/total?style=flat&logo=github&color=brightgreen&label=downloads" alt="downloads"></a> <a href="https://github.com/Hyuntae-Jeong/Woodada/stargazers"><img src="https://img.shields.io/github/stars/Hyuntae-Jeong/Woodada?style=flat&logo=github" alt="stars"></a><br>
+<a href="https://github.com/Hyuntae-Jeong/Woodada/releases"><img src="https://img.shields.io/github/downloads/Hyuntae-Jeong/Woodada/total?style=flat&logo=github&color=brightgreen&label=downloads" alt="downloads"></a><br>
+<a href="https://github.com/Hyuntae-Jeong/Woodada/stargazers"><img src="https://img.shields.io/github/stars/Hyuntae-Jeong/Woodada?style=flat&logo=github" alt="stars"></a><br>
 <a href="https://github.com/Hyuntae-Jeong/Woodada/releases/latest"><img src="https://img.shields.io/github/v/release/Hyuntae-Jeong/Woodada?style=flat&logo=github&color=blue" alt="release"></a>
 </td>
 <td align="center" width="33%" valign="top">
 <a href="https://github.com/Hyuntae-Jeong/Pinstock"><img src="https://raw.githubusercontent.com/Hyuntae-Jeong/Pinstock/main/docs/logo.png" width="120" alt="Pinstock"></a><br>
 <a href="https://github.com/Hyuntae-Jeong/Pinstock"><b>📈 Pinstock</b></a><br>
 <sub>Real-time Stock Ticker Widget</sub><br><br>
-<a href="https://github.com/Hyuntae-Jeong/Pinstock/releases"><img src="https://img.shields.io/github/downloads/Hyuntae-Jeong/Pinstock/total?style=flat&logo=github&color=brightgreen&label=downloads" alt="downloads"></a> <a href="https://github.com/Hyuntae-Jeong/Pinstock/stargazers"><img src="https://img.shields.io/github/stars/Hyuntae-Jeong/Pinstock?style=flat&logo=github" alt="stars"></a><br>
+<a href="https://github.com/Hyuntae-Jeong/Pinstock/releases"><img src="https://img.shields.io/github/downloads/Hyuntae-Jeong/Pinstock/total?style=flat&logo=github&color=brightgreen&label=downloads" alt="downloads"></a><br>
+<a href="https://github.com/Hyuntae-Jeong/Pinstock/stargazers"><img src="https://img.shields.io/github/stars/Hyuntae-Jeong/Pinstock?style=flat&logo=github" alt="stars"></a><br>
 <a href="https://github.com/Hyuntae-Jeong/Pinstock/releases/latest"><img src="https://img.shields.io/github/v/release/Hyuntae-Jeong/Pinstock?style=flat&logo=github&color=blue" alt="release"></a>
 </td>
 <td align="center" width="33%" valign="top">
 <a href="https://github.com/Hyuntae-Jeong/Sealock"><img src="https://raw.githubusercontent.com/Hyuntae-Jeong/Sealock/master/icons/icon_win_256.png" width="120" alt="Sealock"></a><br>
 <a href="https://github.com/Hyuntae-Jeong/Sealock"><b>🦭 Sealock</b></a><br>
 <sub>MariaDB Envers Audit History Viewer</sub><br><br>
-<a href="https://github.com/Hyuntae-Jeong/Sealock/releases"><img src="https://img.shields.io/github/downloads/Hyuntae-Jeong/Sealock/total?style=flat&logo=github&color=brightgreen&label=downloads" alt="downloads"></a> <a href="https://github.com/Hyuntae-Jeong/Sealock/stargazers"><img src="https://img.shields.io/github/stars/Hyuntae-Jeong/Sealock?style=flat&logo=github" alt="stars"></a><br>
+<a href="https://github.com/Hyuntae-Jeong/Sealock/releases"><img src="https://img.shields.io/github/downloads/Hyuntae-Jeong/Sealock/total?style=flat&logo=github&color=brightgreen&label=downloads" alt="downloads"></a><br>
+<a href="https://github.com/Hyuntae-Jeong/Sealock/stargazers"><img src="https://img.shields.io/github/stars/Hyuntae-Jeong/Sealock?style=flat&logo=github" alt="stars"></a><br>
 <a href="https://github.com/Hyuntae-Jeong/Sealock/releases/latest"><img src="https://img.shields.io/github/v/release/Hyuntae-Jeong/Sealock?style=flat&logo=github&color=blue" alt="release"></a>
 </td>
 </tr>

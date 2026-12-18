@@ -38,6 +38,10 @@ MariaDB Envers Audit History Viewer<br>
 [![PR #408](https://img.shields.io/badge/PR-%23408_merged-8957e5?style=flat&logo=github)](https://github.com/syvixor/skills-icons/pull/408)
 [![Stars](https://img.shields.io/github/stars/syvixor/skills-icons?style=flat&logo=github)](https://github.com/syvixor/skills-icons)
 
+[![runcat-dev/RunnerGallery](https://img.shields.io/badge/repo-runcat--dev%2FRunnerGallery-0969da?style=flat&logo=github)](https://github.com/runcat-dev/RunnerGallery)
+[![PR #98](https://img.shields.io/badge/PR-%2398_merged-8957e5?style=flat&logo=github)](https://github.com/runcat-dev/RunnerGallery/pull/98)
+[![Stars](https://img.shields.io/github/stars/runcat-dev/RunnerGallery?style=flat&logo=github)](https://github.com/runcat-dev/RunnerGallery)
+
 <!--
 ## 🧩 Problem Solving
 
